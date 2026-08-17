@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(git add *)",
-      "Bash(git commit -m 'Initial commit: GATES Meeting Scheduler static build *)"
+      "Bash(git commit -m 'Initial commit: GATES Meeting Scheduler static build *)",
+      "Bash(gh repo *)",
+      "Bash(git commit *)"
     ]
   }
 }
